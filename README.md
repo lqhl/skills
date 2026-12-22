@@ -1,5 +1,7 @@
 # Personal Agent Skills (`lqhl/skills`)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 个人维护的跨 Agent 全局技能仓库，兼容 **AGY (Antigravity)**、**Pi**、**Codex**、**Claude Code** 等遵循 `SKILL.md` 规范的 AI 编码代理。
 
 ## 技能列表
